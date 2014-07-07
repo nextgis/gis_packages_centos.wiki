@@ -29,8 +29,8 @@ Building packages
 
 7. Ready packages can be put together in the repository, [more](http://wiki.centos.org/HowTos/CreateLocalRepos)
 
-Замечания
----------
+Notes
+-----
         
 * spec-files are located inside *.src.rpm
 * Boost v1.55 from [enetres](http://repo.enetres.net/) was used for building. This library is used by Mapnik and CGAL (to build pgRouting).
