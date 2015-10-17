@@ -23,11 +23,15 @@ Building packages
 
         rpmbuild -ba --target=x86_64 mapserver.spec
 
-6. Check that package installs correctly - go to RPMS/x86_64 and install it:
+6. If CMake cannot find PostgreSQL, check utility `pg_config`. The following command can help you:
+
+        ln -s /usr/pgsql-9.4/bin/pg_config /usr/local/sbin/pg_config
+
+7. Check that package installs correctly - go to RPMS/x86_64 and install it:
 
         rpm -ivh mapserver-6.4.1-0.el6.x86_64.rpm
 
-7. Ready packages can be put together in the repository, [more](http://wiki.centos.org/HowTos/CreateLocalRepos)
+8. Ready packages can be put together in the repository, [more](http://wiki.centos.org/HowTos/CreateLocalRepos)
 
 Notes
 -----
