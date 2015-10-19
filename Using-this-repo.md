@@ -14,6 +14,6 @@ Add repo with GDAL and other geospatial software:
 
 Add repo with PosgreSQL and PostGIS and install them (required for pgRouting) as it is described in this [manual](https://trac.osgeo.org/postgis/wiki/UsersWikiPostGIS21CentOS6pgdg).
 
-Now you can install packages, all required dependencies will be taken from other repos. For example to install pgRouting:
+Now you can install packages, all required dependencies will be taken from other repos. For example to install pgRouting 2.1.0:
 
     yum install pgrouting_94
