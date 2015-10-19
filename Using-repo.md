@@ -2,7 +2,7 @@ All packages can be found in this [repository](http://nextgis.ru/programs/centos
 
     wget http://nextgis.ru/programs/centos/nextgis.repo -O /etc/yum.repos.d/nextgis.repo
 
-Add repo with latest version of Boost libraries (needs for pgRouting):
+Add repo with latest version of Boost libraries (needs for pgRouting at least):
 
     wget http://repo.enetres.net/enetres.repo -O /etc/yum.repos.d/enetres.repo
 
